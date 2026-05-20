@@ -1,0 +1,14 @@
+# 個人設定ファイル（テンプレートのみ公開）
+settings.json
+
+# スナップショット・ログ
+_codex_local_controller_snapshots/
+
+# Python キャッシュ
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+.DS_Store
+Thumbs.db

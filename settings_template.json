@@ -1,0 +1,15 @@
+{
+  "codex_mode": "App Server 推奨",
+  "codex_exec_permission": "b. 作業フォルダ内だけ許可",
+  "codex_app_server_url": "ws://127.0.0.1:8792",
+  "codex_path": "C:\\Users\\YOUR_USERNAME\\AppData\\Roaming\\npm\\codex.cmd",
+  "comfy_target_mode": "running",
+  "comfy_url": "http://127.0.0.1:8188",
+  "comfy_main_path": "",
+  "output_dir": "",
+  "models_path": "D:/YOUR_PATH/models",
+  "custom_nodes_path": "D:/YOUR_PATH/custom_nodes",
+  "last_workflow": "",
+  "autofetch_outputs": true,
+  "faq_choice": "既存ComfyUIでworkflowを動かしたい"
+}

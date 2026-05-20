@@ -1,0 +1,9 @@
+# RogoAI Comfy Doctor - 依存ライブラリ
+# pip install -r requirements.txt
+
+# tkinter は Python 標準ライブラリに含まれるためここには不要
+# websockets（Codex App Server との WebSocket 通信）
+websockets>=12.0
+
+# requests（ComfyUI API との通信）
+requests>=2.31.0
